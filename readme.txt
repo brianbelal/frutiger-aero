@@ -7,7 +7,7 @@ Author URI: https://github.com/brianbelal
 Description: A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
 Version: 2.0.0-dev
 Tags: two-columns
-Requires at least: 4.5
+Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
