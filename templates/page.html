@@ -1,83 +1,91 @@
-<!-- wp:template-part {"slug":"header"} /-->
+<!-- wp:template-part {"slug":"branding"} /-->
 
-<!-- wp:group {"className":"content-wrapper","layout":{"type":"constrained"}} -->
-<div class="wp-block-group content-wrapper">
+<!-- wp:group {"className":"site","layout":{"type":"constrained"}} -->
+<div class="wp-block-group site">
 
-	<!-- wp:columns {"align":"wide"} -->
-	<div class="wp-block-columns alignwide">
+	<!-- wp:template-part {"slug":"header"} /-->
 
-		<!-- wp:column {"width":"70%"} -->
-		<div class="wp-block-column" style="flex-basis:70%">
+	<!-- wp:group {"className":"content-wrapper","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group content-wrapper">
 
-			<!-- wp:group {"tagName":"main","anchor":"primary","layout":{"type":"default"}} -->
-			<main id="primary" class="wp-block-group">
+		<!-- wp:columns {"align":"wide","className":"site-layout-columns"} -->
+		<div class="wp-block-columns alignwide site-layout-columns">
 
-				<!-- wp:group {"tagName":"article","layout":{"type":"constrained"}} -->
-				<article class="wp-block-group">
+			<!-- wp:column {"width":"72%","className":"site-main-column"} -->
+			<div class="wp-block-column site-main-column" style="flex-basis:72%">
 
-					<!-- wp:post-title {"level":1} /-->
+				<!-- wp:group {"tagName":"main","anchor":"primary","className":"site-main","layout":{"type":"default"}} -->
+				<main id="primary" class="wp-block-group site-main">
 
-					<!-- wp:post-featured-image {"isLink":false} /-->
+					<!-- wp:group {"tagName":"article","layout":{"type":"constrained"}} -->
+					<article class="wp-block-group">
 
-					<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+						<!-- wp:post-title {"level":1} /-->
 
-				</article>
+						<!-- wp:post-featured-image {"isLink":false} /-->
+
+						<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+					</article>
+					<!-- /wp:group -->
+
+					<!-- wp:comments -->
+					<div class="wp-block-comments">
+						<!-- wp:comments-title /-->
+						<!-- wp:comment-template -->
+							<!-- wp:columns -->
+							<div class="wp-block-columns">
+								<!-- wp:column {"width":"48px"} -->
+								<div class="wp-block-column" style="flex-basis:48px">
+									<!-- wp:avatar {"size":48} /-->
+								</div>
+								<!-- /wp:column -->
+								<!-- wp:column -->
+								<div class="wp-block-column">
+									<!-- wp:comment-author-name /-->
+									<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"}} -->
+									<div class="wp-block-group">
+										<!-- wp:comment-date /-->
+										<!-- wp:comment-edit-link /-->
+									</div>
+									<!-- /wp:group -->
+									<!-- wp:comment-content /-->
+									<!-- wp:comment-reply-link /-->
+								</div>
+								<!-- /wp:column -->
+							</div>
+							<!-- /wp:columns -->
+						<!-- /wp:comment-template -->
+
+						<!-- wp:comments-pagination -->
+							<!-- wp:comments-pagination-previous /-->
+							<!-- wp:comments-pagination-numbers /-->
+							<!-- wp:comments-pagination-next /-->
+						<!-- /wp:comments-pagination -->
+
+						<!-- wp:post-comments-form /-->
+					</div>
+					<!-- /wp:comments -->
+
+				</main>
 				<!-- /wp:group -->
 
-				<!-- wp:comments -->
-				<div class="wp-block-comments">
-					<!-- wp:comments-title /-->
-					<!-- wp:comment-template -->
-						<!-- wp:columns -->
-						<div class="wp-block-columns">
-							<!-- wp:column {"width":"48px"} -->
-							<div class="wp-block-column" style="flex-basis:48px">
-								<!-- wp:avatar {"size":48} /-->
-							</div>
-							<!-- /wp:column -->
-							<!-- wp:column -->
-							<div class="wp-block-column">
-								<!-- wp:comment-author-name /-->
-								<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"}} -->
-								<div class="wp-block-group">
-									<!-- wp:comment-date /-->
-									<!-- wp:comment-edit-link /-->
-								</div>
-								<!-- /wp:group -->
-								<!-- wp:comment-content /-->
-								<!-- wp:comment-reply-link /-->
-							</div>
-							<!-- /wp:column -->
-						</div>
-						<!-- /wp:columns -->
-					<!-- /wp:comment-template -->
+			</div>
+			<!-- /wp:column -->
 
-					<!-- wp:comments-pagination -->
-						<!-- wp:comments-pagination-previous /-->
-						<!-- wp:comments-pagination-numbers /-->
-						<!-- wp:comments-pagination-next /-->
-					<!-- /wp:comments-pagination -->
-
-					<!-- wp:post-comments-form /-->
-				</div>
-				<!-- /wp:comments -->
-
-			</main>
-			<!-- /wp:group -->
+			<!-- wp:column {"width":"28%","className":"sidebar-column"} -->
+			<div class="wp-block-column sidebar-column" style="flex-basis:28%">
+				<!-- wp:template-part {"slug":"sidebar"} /-->
+			</div>
+			<!-- /wp:column -->
 
 		</div>
-		<!-- /wp:column -->
-
-		<!-- wp:column {"width":"30%"} -->
-		<div class="wp-block-column" style="flex-basis:30%">
-			<!-- wp:template-part {"slug":"sidebar"} /-->
-		</div>
-		<!-- /wp:column -->
+		<!-- /wp:columns -->
 
 	</div>
-	<!-- /wp:columns -->
+	<!-- /wp:group -->
+
+	<!-- wp:template-part {"slug":"footer"} /-->
 
 </div>
 <!-- /wp:group -->
-
-<!-- wp:template-part {"slug":"footer"} /-->

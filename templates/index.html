@@ -1,90 +1,103 @@
-<!-- wp:template-part {"slug":"header"} /-->
+<!-- wp:template-part {"slug":"branding"} /-->
 
-<!-- wp:group {"className":"content-wrapper","layout":{"type":"constrained"}} -->
-<div class="wp-block-group content-wrapper">
+<!-- wp:group {"className":"site","layout":{"type":"constrained"}} -->
+<div class="wp-block-group site">
 
-	<!-- wp:columns {"align":"wide"} -->
-	<div class="wp-block-columns alignwide">
+	<!-- wp:template-part {"slug":"header"} /-->
 
-		<!-- wp:column {"width":"70%"} -->
-		<div class="wp-block-column" style="flex-basis:70%">
+	<!-- wp:group {"className":"content-wrapper","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group content-wrapper">
 
-			<!-- wp:group {"tagName":"main","anchor":"primary","layout":{"type":"default"}} -->
-			<main id="primary" class="wp-block-group">
+		<!-- wp:columns {"align":"wide","className":"site-layout-columns"} -->
+		<div class="wp-block-columns alignwide site-layout-columns">
 
-				<!-- wp:query {"query":{"inherit":true}} -->
-				<div class="wp-block-query">
+			<!-- wp:column {"width":"72%","className":"site-main-column"} -->
+			<div class="wp-block-column site-main-column" style="flex-basis:72%">
 
-					<!-- wp:post-template -->
+				<!-- wp:group {"tagName":"main","anchor":"primary","className":"site-main","layout":{"type":"default"}} -->
+				<main id="primary" class="wp-block-group site-main">
 
-						<!-- wp:group {"tagName":"article","layout":{"type":"constrained"}} -->
-						<article class="wp-block-group">
+					<!-- wp:query {"query":{"inherit":true}} -->
+					<div class="wp-block-query">
 
-							<!-- wp:post-title {"isLink":true} /-->
+						<!-- wp:post-template -->
 
-							<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"}} -->
-							<div class="wp-block-group">
-								<!-- wp:post-date /-->
-								<!-- wp:post-author {"showAvatar":false} /-->
+							<!-- wp:group {"tagName":"article","layout":{"type":"constrained"}} -->
+							<article class="wp-block-group">
+
+								<!-- wp:post-title {"isLink":true} /-->
+
+								<!-- wp:group {"className":"entry-meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+								<div class="wp-block-group entry-meta">
+									<!-- wp:post-date /-->
+									<!-- wp:post-author {"showAvatar":false} /-->
+								</div>
+								<!-- /wp:group -->
+
+								<!-- wp:post-featured-image {"isLink":true} /-->
+
+								<!-- wp:post-excerpt {"moreText":"Read more →"} /-->
+
+								<!-- wp:group {"className":"entry-footer","layout":{"type":"constrained"}} -->
+								<div class="wp-block-group entry-footer">
+									<!-- wp:post-terms {"term":"category","prefix":"Posted in "} /-->
+									<!-- wp:post-terms {"term":"post_tag","prefix":"Tagged "} /-->
+								</div>
+								<!-- /wp:group -->
+
+							</article>
+							<!-- /wp:group -->
+
+						<!-- /wp:post-template -->
+
+						<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+							<!-- wp:query-pagination-previous /-->
+							<!-- wp:query-pagination-numbers /-->
+							<!-- wp:query-pagination-next /-->
+						<!-- /wp:query-pagination -->
+
+						<!-- wp:query-no-results -->
+
+							<!-- wp:group {"className":"no-results not-found","layout":{"type":"constrained"}} -->
+							<div class="wp-block-group no-results not-found">
+
+								<!-- wp:heading {"level":1} -->
+								<h1 class="wp-block-heading">Nothing Found</h1>
+								<!-- /wp:heading -->
+
+								<!-- wp:paragraph -->
+								<p>It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help.</p>
+								<!-- /wp:paragraph -->
+
+								<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search…","buttonText":"Search"} /-->
+
 							</div>
 							<!-- /wp:group -->
 
-							<!-- wp:post-featured-image {"isLink":true} /-->
+						<!-- /wp:query-no-results -->
 
-							<!-- wp:post-excerpt {"moreText":"Read more →"} /-->
+					</div>
+					<!-- /wp:query -->
 
-							<!-- wp:post-terms {"term":"category"} /-->
+				</main>
+				<!-- /wp:group -->
 
-						</article>
-						<!-- /wp:group -->
+			</div>
+			<!-- /wp:column -->
 
-					<!-- /wp:post-template -->
-
-					<!-- wp:query-pagination -->
-						<!-- wp:query-pagination-previous /-->
-						<!-- wp:query-pagination-numbers /-->
-						<!-- wp:query-pagination-next /-->
-					<!-- /wp:query-pagination -->
-
-					<!-- wp:query-no-results -->
-
-						<!-- wp:group {"className":"no-results not-found","layout":{"type":"constrained"}} -->
-						<div class="wp-block-group no-results not-found">
-
-							<!-- wp:heading {"level":1} -->
-							<h1 class="wp-block-heading">Nothing Found</h1>
-							<!-- /wp:heading -->
-
-							<!-- wp:paragraph -->
-							<p>It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help.</p>
-							<!-- /wp:paragraph -->
-
-							<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search…","buttonText":"Search"} /-->
-
-						</div>
-						<!-- /wp:group -->
-
-					<!-- /wp:query-no-results -->
-
-				</div>
-				<!-- /wp:query -->
-
-			</main>
-			<!-- /wp:group -->
+			<!-- wp:column {"width":"28%","className":"sidebar-column"} -->
+			<div class="wp-block-column sidebar-column" style="flex-basis:28%">
+				<!-- wp:template-part {"slug":"sidebar"} /-->
+			</div>
+			<!-- /wp:column -->
 
 		</div>
-		<!-- /wp:column -->
-
-		<!-- wp:column {"width":"30%"} -->
-		<div class="wp-block-column" style="flex-basis:30%">
-			<!-- wp:template-part {"slug":"sidebar"} /-->
-		</div>
-		<!-- /wp:column -->
+		<!-- /wp:columns -->
 
 	</div>
-	<!-- /wp:columns -->
+	<!-- /wp:group -->
+
+	<!-- wp:template-part {"slug":"footer"} /-->
 
 </div>
 <!-- /wp:group -->
-
-<!-- wp:template-part {"slug":"footer"} /-->
